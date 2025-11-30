@@ -1,0 +1,5 @@
+{
+  "name": "Xiaohongshu Personality Test MVP",
+  "description": "A mobile-first, dopamine-style psychological test app with verification gate, quiz logic, and shareable result cards.",
+  "requestFramePermissions": []
+}
